@@ -52,6 +52,5 @@ async def main() -> None:
 if __name__ == "__main__":
     try:
         asyncio.run(main())
-    except (KeyboardInterrupt, SystemExit) as exc:
-        if isinstance(exc, SystemExit) and exc.code:
-            print(exc.code)
+    except KeyboardInterrupt:
+        pass
